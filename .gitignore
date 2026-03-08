@@ -65,6 +65,11 @@ db.sqlite3-journal
 instance/
 .webassets-cache
 
+# Project-specific (uncomment if you want to exclude from repo)
+# *.h5
+# Database.db
+# Datasets/
+
 # Scrapy stuff:
 .scrapy
 
